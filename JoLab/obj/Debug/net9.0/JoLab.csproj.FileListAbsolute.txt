@@ -335,7 +335,6 @@ C:\Projects\Lab\JoLab\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.Workspaces.MSBu
 C:\Projects\Lab\JoLab\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
 C:\Projects\Lab\JoLab\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
 C:\Projects\Lab\JoLab\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
-C:\Projects\JoLabProject\JoLab\bin\Debug\net9.0\admin-sdk.json
 C:\Projects\JoLabProject\JoLab\bin\Debug\net9.0\appsettings.Development.json
 C:\Projects\JoLabProject\JoLab\bin\Debug\net9.0\appsettings.json
 C:\Projects\JoLabProject\JoLab\bin\Debug\net9.0\JoLab.staticwebassets.endpoints.json

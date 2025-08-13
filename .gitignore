@@ -4,3 +4,8 @@
 
 /JoLab/.vs/JoLab/v17/.suo
 /JoLab/.vs/JoLab/v17/DocumentLayout.backup.json
+*.vsidx
+/JoLab/.vs/JoLab/FileContentIndex/1d1b21ae-37cf-4344-8252-6387bf900ea6.vsidx
+/JoLab/.vs/JoLab/FileContentIndex/581812ae-3347-46ae-a7ff-af0e90918a37.vsidx
+/JoLab/.vs/JoLab/FileContentIndex/bf46a071-1e93-404b-b3c3-135c310078a2.vsidx
+/JoLab/bin/Debug/net9.0/admin-sdk.json

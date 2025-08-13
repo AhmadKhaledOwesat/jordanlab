@@ -44,9 +44,9 @@ C:\Projects\JoLabProject\JoLab.Application\obj\Debug\net9.0\JoLab.Application.Ge
 C:\Projects\JoLabProject\JoLab.Application\obj\Debug\net9.0\JoLab.Application.AssemblyInfoInputs.cache
 C:\Projects\JoLabProject\JoLab.Application\obj\Debug\net9.0\JoLab.Application.AssemblyInfo.cs
 C:\Projects\JoLabProject\JoLab.Application\obj\Debug\net9.0\JoLab.Application.csproj.CoreCompileInputs.cache
+C:\Projects\JoLabProject\JoLab.Application\obj\Debug\net9.0\JoLab.Application.sourcelink.json
 C:\Projects\JoLabProject\JoLab.Application\obj\Debug\net9.0\JoLab.Ap.F642231E.Up2Date
 C:\Projects\JoLabProject\JoLab.Application\obj\Debug\net9.0\JoLab.Application.dll
 C:\Projects\JoLabProject\JoLab.Application\obj\Debug\net9.0\refint\JoLab.Application.dll
 C:\Projects\JoLabProject\JoLab.Application\obj\Debug\net9.0\JoLab.Application.pdb
 C:\Projects\JoLabProject\JoLab.Application\obj\Debug\net9.0\ref\JoLab.Application.dll
-C:\Projects\JoLabProject\JoLab.Application\obj\Debug\net9.0\JoLab.Application.sourcelink.json

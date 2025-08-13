@@ -42,8 +42,8 @@ C:\Projects\JoLabProject\JoLab.Domain\obj\Debug\net9.0\JoLab.Domain.GeneratedMSB
 C:\Projects\JoLabProject\JoLab.Domain\obj\Debug\net9.0\JoLab.Domain.AssemblyInfoInputs.cache
 C:\Projects\JoLabProject\JoLab.Domain\obj\Debug\net9.0\JoLab.Domain.AssemblyInfo.cs
 C:\Projects\JoLabProject\JoLab.Domain\obj\Debug\net9.0\JoLab.Domain.csproj.CoreCompileInputs.cache
+C:\Projects\JoLabProject\JoLab.Domain\obj\Debug\net9.0\JoLab.Domain.sourcelink.json
 C:\Projects\JoLabProject\JoLab.Domain\obj\Debug\net9.0\JoLab.Domain.dll
 C:\Projects\JoLabProject\JoLab.Domain\obj\Debug\net9.0\refint\JoLab.Domain.dll
 C:\Projects\JoLabProject\JoLab.Domain\obj\Debug\net9.0\JoLab.Domain.pdb
 C:\Projects\JoLabProject\JoLab.Domain\obj\Debug\net9.0\ref\JoLab.Domain.dll
-C:\Projects\JoLabProject\JoLab.Domain\obj\Debug\net9.0\JoLab.Domain.sourcelink.json
