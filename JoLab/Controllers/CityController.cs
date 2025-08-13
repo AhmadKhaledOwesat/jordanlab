@@ -7,7 +7,6 @@ using Microsoft.AspNetCore.Mvc;
 
 namespace JoLab.Controllers
 {
-    //[Authorize]
     [ApiController]
     [Route("api/[controller]")]
     [EnableCors("AllowAllOrigins")]
