@@ -1,0 +1,6 @@
+﻿################################################################################
+# This .gitignore file was automatically created by Microsoft(R) Visual Studio.
+################################################################################
+
+/JoLab/.vs/JoLab/v17/.suo
+/JoLab/.vs/JoLab/v17/DocumentLayout.backup.json
